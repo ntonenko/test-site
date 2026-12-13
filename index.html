@@ -10,12 +10,19 @@
   <main class="container">
     <span class="badge">GitHub Pages</span>
     <h1>Привіт! Це мій перший сайт</h1>
-    <p>
+    <p id="status-text">
       Сторінка розміщена на GitHub Pages і оновлюється автоматично після кожного коміту.
     </p>
-    <a class="button" href="https://github.com" target="_blank" rel="noopener noreferrer">
-      Відкрити GitHub
-    </a>
+
+    <div class="actions">
+      <button id="click-counter" class="button" type="button">Натисни мене</button>
+      <button id="theme-toggle" class="button secondary" type="button">Темна тема</button>
+      <a class="button link-btn" href="https://github.com" target="_blank" rel="noopener noreferrer">
+        GitHub
+      </a>
+    </div>
   </main>
+
+  <script src="./script.js" defer></script>
 </body>
 </html>
